@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "articles": 373,
+    "stories": 60,
+    "wire_duplicates": 193
+  },
+  "context": {
+    "bm25@300": {
+      "latest_fact_in_context": 0.55,
+      "only_stale_fact": 0.417,
+      "latest_and_stale_both": 0.417,
+      "duplicate_token_share": 0.251,
+      "avg_tokens_used": 237
+    },
+    "bm25@600": {
+      "latest_fact_in_context": 0.883,
+      "only_stale_fact": 0.083,
+      "latest_and_stale_both": 0.883,
+      "duplicate_token_share": 0.405,
+      "avg_tokens_used": 535
+    },
+    "bm25@1200": {
+      "latest_fact_in_context": 0.983,
+      "only_stale_fact": 0.017,
+      "latest_and_stale_both": 0.983,
+      "duplicate_token_share": 0.447,
+      "avg_tokens_used": 1152
+    },
+    "packed@300": {
+      "latest_fact_in_context": 1.0,
+      "only_stale_fact": 0.0,
+      "latest_and_stale_both": 0.0,
+      "duplicate_token_share": 0.0,
+      "avg_tokens_used": 242
+    },
+    "packed@600": {
+      "latest_fact_in_context": 1.0,
+      "only_stale_fact": 0.0,
+      "latest_and_stale_both": 0.0,
+      "duplicate_token_share": 0.0,
+      "avg_tokens_used": 526
+    },
+    "packed@1200": {
+      "latest_fact_in_context": 1.0,
+      "only_stale_fact": 0.0,
+      "latest_and_stale_both": 0.0,
+      "duplicate_token_share": 0.0,
+      "avg_tokens_used": 972
+    }
+  },
+  "claims": {
+    "planted_errors_caught": {
+      "number": "60/60",
+      "date": "60/60",
+      "misattributed": "60/60",
+      "invented": "60/60"
+    },
+    "correct_claims_wrongly_flagged": "0/660"
+  }
+}
